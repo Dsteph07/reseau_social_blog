@@ -1,0 +1,19 @@
+{
+    "messages": [],
+    "users": [
+        {
+            "password": "1234",
+            "messageIds": [],
+            "uuid": "6980ef9d-8e0c-45e0-a691-1053036f2448",
+            "followsIds": [],
+            "username": "User1"
+        },
+        {
+            "password": "1234",
+            "messageIds": [],
+            "uuid": "df6d27bf-0d14-4b0b-b775-68a762cbf311",
+            "followsIds": [],
+            "username": "User2"
+        }
+    ]
+}

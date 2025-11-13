@@ -1,0 +1,64 @@
+{
+    "messages": [
+        {
+            "data": {
+                "date": "01/12/2024 17h50:31",
+                "bookmarkedIDs": [],
+                "userID": "c4f09825-373c-4042-95c2-1eff1b137bfc"
+            },
+            "id": "0c625601-d4fa-4e01-9110-2e68103377c6",
+            "content": {"text": "tree house ball"}
+        },
+        {
+            "data": {
+                "date": "01/12/2024 17h50:37",
+                "bookmarkedIDs": [],
+                "userID": "7e678681-cd3b-4d29-b3fa-973f966d4284"
+            },
+            "id": "782feaaa-42f0-4019-8eaa-282a16904d41",
+            "content": {"text": "tree"}
+        },
+        {
+            "data": {
+                "date": "01/12/2024 19h38:10",
+                "bookmarkedIDs": [],
+                "userID": "c4f09825-373c-4042-95c2-1eff1b137bfc"
+            },
+            "id": "632cbacc-5b21-40ce-b71d-5dc966762035",
+            "content": {"text": "fff"}
+        }
+    ],
+    "users": [
+        {
+            "password": "1234",
+            "messageIds": [],
+            "uuid": "6980ef9d-8e0c-45e0-a691-1053036f2448",
+            "followsIds": [],
+            "username": "User1"
+        },
+        {
+            "password": "1234",
+            "messageIds": [],
+            "uuid": "df6d27bf-0d14-4b0b-b775-68a762cbf311",
+            "followsIds": [],
+            "username": "User2"
+        },
+        {
+            "password": "1234",
+            "messageIds": [
+                "0c625601-d4fa-4e01-9110-2e68103377c6",
+                "632cbacc-5b21-40ce-b71d-5dc966762035"
+            ],
+            "uuid": "c4f09825-373c-4042-95c2-1eff1b137bfc",
+            "followsIds": [],
+            "username": "Toto"
+        },
+        {
+            "password": "1234",
+            "messageIds": ["782feaaa-42f0-4019-8eaa-282a16904d41"],
+            "uuid": "7e678681-cd3b-4d29-b3fa-973f966d4284",
+            "followsIds": [],
+            "username": "Titi"
+        }
+    ]
+}
